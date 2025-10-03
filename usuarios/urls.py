@@ -48,8 +48,6 @@ urlpatterns = [
     path('solicitudes/marcar/<int:pk>/', views.marcar_solicitud, name='marcar_solicitud'),
     path('solicitudes/eliminar/<int:pk>/', views.eliminar_solicitud, name='eliminar_solicitud'),    
     path('recuperar/', views.recuperar_contrasena, name='password_reset_custom'),
-<<<<<<< HEAD
-=======
     path('inicio_P', views.inicioPrincipal, name="inicio_P"),
     path("cargar/mis_comentarios/", views.mis_comentarios, name="mis_comentarios"),
     path("comentarios/agregar/", views.agregar_comentario, name="agregar_comentario"),
@@ -66,5 +64,4 @@ urlpatterns = [
     path('administracion/editar-experiencia/<int:id>/', views.editar_experiencia, name="editar_experiencia"),
     path('administracion/eliminar-experiencia/<int:id>/', views.eliminar_experiencia, name="eliminar_experiencia"),
     path("chatbot/proxy/", views.proxy_chatbot, name="proxy_chatbot"),
->>>>>>> ec3b0b2 (Propuesta de pagina)
 ]

@@ -94,12 +94,7 @@ DATABASES = {
     }
 }
 
-<<<<<<< HEAD
-=======
 GOOGLE_MAPS_API_KEY = "AIzaSyBkgVmxu0GyQzeYwlZRqTZ5MndFAnQfmJo"
-
-
->>>>>>> ec3b0b2 (Propuesta de pagina)
 # Password validation
 # https://docs.djangoproject.com/en/4.2/ref/settings/#auth-password-validators
 
@@ -159,13 +154,9 @@ EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_HOST_USER = "leo123lun@gmail.com"
 EMAIL_HOST_PASSWORD = "wjrk rsvk pqlr cttu"
-<<<<<<< HEAD
-=======
-
 
 GALERIA_ROOT = os.path.join(BASE_DIR, 'galeria')
 GALERIA_URL = '/galeria/'
 
 EXPERIENCIAS_ROOT = os.path.join(BASE_DIR, 'experiencias')
 EXPERIENCIAS_URL = '/experiencias/'
->>>>>>> ec3b0b2 (Propuesta de pagina)
